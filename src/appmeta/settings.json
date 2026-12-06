@@ -1,0 +1,24 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "location": {
+      "type": "geolocation",
+      "label": "Location",
+      "description": "Where the sun is computed for. In auto mode, the city of the BUSY Bar's time zone.",
+      "default": { "mode": "auto", "name": "Auto" }
+    },
+    "hour24": { "type": "boolean", "label": "24-hour clock", "default": true },
+    "show_date": { "type": "boolean", "label": "Show the date now and then", "default": true },
+    "sky_step": {
+      "type": "enum",
+      "label": "Sky updates",
+      "default": "30",
+      "options": [
+        { "value": "30", "label": "Every half hour" },
+        { "value": "10", "label": "Every 10 minutes" },
+        { "value": "1", "label": "Every minute" }
+      ]
+    }
+  }
+}
